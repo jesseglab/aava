@@ -1,115 +1,117 @@
+<p align="center"><img src="docs/media/app-icon.png" width="88" alt="Aava’s ink and periwinkle A"></p>
+<p align="center"><strong>A personal Mac browser, by Geeklab.</strong></p>
 <p align="center">
-  <img src="docs/media/app-icon.png" width="104" alt="Aava’s ink and periwinkle letter A">
-</p>
-<h1 align="center">aava</h1>
-<p align="center"><strong>Room to browse.</strong><br>A personal Mac browser, by Geeklab.</p>
-<p align="center">
-  <a href="#a-familiar-place-a-few-new-possibilities">Explore</a> ·
-  <a href="#coming-from-arc">Compare with Arc</a> ·
-  <a href="https://github.com/jesseglab/aava/releases/tag/v0.3.0-alpha.2">Download preview</a> ·
-  <a href="docs/public/BUILDING.md">Build for Mac</a> ·
-  <a href="docs/public/PREVIEW-STATUS.md">Preview status</a>
+  <a href="#make-yourself-at-home">Explore</a> ·
+  <a href="#bring-arc-with-you">Move from Arc</a> ·
+  <a href="#familiar-from-arc-more-room-to-make-it-yours">Compare</a> ·
+  <a href="#try-aava">Get Aava</a> ·
+  <a href="docs/public/CURRENT-CHECKPOINT.md">Development status</a>
 </p>
 
-![A little more room to browse. Aava by Geeklab.](docs/media/cover.svg)
+![Room to browse. Familiar spaces. Your own rhythm. Aava by Geeklab.](docs/media/github-cover.svg)
 
-Aava brings the sidebar you love into a browser you can make your own. Keep projects in separate spaces, give important tabs a permanent home, and let AI work in a separate Mini session while you keep browsing.
+Aava puts your projects, people, and favorite corners of the internet within reach. A compact sidebar. Spaces that feel like yours. Chromium for websites and extensions, wrapped in a native Mac interface.
 
-**Native SwiftUI/AppKit shell. Chromium for websites. Direct Mac release first.**
+**SwiftUI + AppKit · Chromium / CEF · Apple Silicon · macOS 14+**
 
-> **0.3.0-alpha.2 · Signed developer preview · Build 6**<br>
-> This is a working browser in active development. The download is Developer ID signed by Geeklab, but **not yet notarized**. Dark Reader has passed initial native checks; broader extension compatibility, real Meet/Teams calls and popouts, and a production update service remain unfinished. macOS may block the download until notarization is complete. [What works, what is tested, and what is next →](docs/public/PREVIEW-STATUS.md)
+> **Where things stand — November 4, 2026**<br>
+> This tour includes the current development checkpoint, **0.3.0 build 28**, which is Developer ID signed and notarized. The public download and published app source still reflect the older **alpha.2 / build 6**, which is signed but **not notarized**. Build 28 is not yet a public download. [Exact release and validation status →](docs/public/CURRENT-CHECKPOINT.md)
 
-![Aava’s native Mac browser with a Tide space, favorite tiles, nested folders and vertical tabs](docs/media/browser.png)
+## Make yourself at home
 
-*Actual native app. All screenshots use a sample workspace, with no personal browsing data.*
+Keep work, after hours, and the next idea in separate spaces. Each has its own sign-ins, extensions, tabs, saved folders, and appearance. Pin what matters, nest the rest, and give the page room to breathe.
 
-## A familiar place. A few new possibilities.
+![Aava’s native sidebar, favorite tiles, nested folders, and browser canvas in a sample Studio space](docs/media/browser.png)
 
-### A space for every side of you
+*Native app capture from the earlier preview, using a sample workspace. Current sidebar details have evolved; no personal browsing data appears here.*
 
-Work, after hours, a new idea. Move between emoji spaces, each with its own tabs, saved folders, colors and **independent browsing profile**. Sign-ins and site storage stay separate between spaces.
+![Tide, Dusk, and Apricot spaces in Aava](docs/media/spaces-tour.gif)
 
-![A tour of Tide, Dusk and Apricot spaces in the native app](docs/media/spaces-tour.gif)
+*A captured-state tour of the native app, not a recording or benchmark of animation speed.*
 
-*Captured-state tour of three spaces; not a recording of transition speed.*
+<table>
+  <tr>
+    <td width="50%"><img src="docs/media/customization.png" alt="Aava appearance controls with presets and color wheels"></td>
+    <td width="50%"><img src="docs/media/private-space.png" alt="Aava private-space PIN controls"></td>
+  </tr>
+  <tr>
+    <td><strong>A space with your name on it.</strong><br>Ten presets, color wheels, image and GIF backgrounds, transparency, noise, and optional glass. Choose emoji, Lucide, or Heroicons artwork.</td>
+    <td><strong>A little privacy, on your terms.</strong><br>Lock a space behind a PIN, blur its contents, and choose when it relocks. This protects access through the interface; it does not encrypt the whole profile on disk.</td>
+  </tr>
+</table>
 
-### Make yourself at home
+*These two screenshots show the earlier native settings layout.*
 
-Choose from ten nature-inspired presets or start with a color wheel. Add an image or GIF, adjust transparency and noise, and choose Lucide, Heroicons or emoji artwork. Favorite tiles can span one or two columns, with a name and a soft color tint.
+## Bring Arc with you
 
-![Aava’s customization drawer with ten themes and per-space color wheels](docs/media/customization.png)
+**In build 28**, the full importer brings over spaces, favorites, folders, tabs, bookmarks, history, saved passwords, supported website sessions, and compatible extensions **with their settings**.
 
-### A little privacy, on your terms
+Quit Arc, choose the profiles to bring over, and let Aava prepare independent spaces. After importing extensions, restart Aava once. Disabled extensions stay disabled; extensions needing manual attention are listed separately.
 
-PIN-locked spaces blur the page and sidebar until unlocked. Keep a space unlocked while moving around, or have it relock after **15 minutes, 30 minutes or an hour** of inactivity.
+- Passwords move directly into Aava’s encrypted local password store, without a CSV export.
+- Modern installed MV3 extensions keep their original identity, saved settings, and permission grants when compatible.
+- Each space gets an independent copy, even when several Arc spaces shared a profile.
+- Arc’s data stays untouched. The full import replaces current Aava spaces and closes their tabs/downloads, saving a session backup first.
 
-![A private Aava space showing its PIN prompt and idle-lock controls](docs/media/private-space.png)
+Some accounts still need a fresh sign-in. Passkeys stay with their provider; device-bound secrets, live calls, and unsaved forms do not transfer. Managed, developer, older MV2, or incomplete extensions may need manual setup. [Migration details and validation →](docs/public/CURRENT-CHECKPOINT.md#arc-migration)
 
-*The PIN is a local interface lock. It does not encrypt the entire browsing profile on disk.*
+## A place for the call, beside your work
 
-### Your AI works. You keep browsing.
+The current development build has a **resizable workbar on the right**. Available participant videos live there, with detected presentations first and meeting controls fixed at the bottom. Click a tile to expand it over the browser; click again to return it.
 
-Mini is a separate, temporary Chromium session with a viewable preview. Give a local coding agent its copyable control prompt, watch what it does, take over, or stop the session. Your everyday tabs and sign-ins stay in the main browser.
+![Workbar layout illustration: sidebar on the left, browser in the center, presentation and participant tiles on the right with controls below](docs/media/workbar-layout.svg)
 
-![Mini’s native preview and control buttons, displaying a local test page](docs/media/mini.png)
+*Layout illustration, not a live-call screenshot. Feed availability depends on the meeting site. Solo Meet/popout checks and synthetic workbar checks have passed; remote presentation behavior and live Teams calls still need validation.*
 
-*Mini shown with a local test page. The agent needs local command access; a chat website alone cannot connect. Mini does not share ordinary profiles, extensions, downloads or camera/microphone access.*
+## Your AI works. You keep browsing.
 
-### Small details that earn their place
+Mini gives a local coding agent its own temporary browser session. Copy the control prompt, watch the preview, take over, or stop it. Your ordinary tabs and sign-ins remain in your browser.
 
-- **Find your way with ⌘T.** Search open tabs, saved pages, history and archived tabs from one compact panel.
-- **Keep the good stuff.** Nested folders, favorite tiles, GitHub PR folders grouped by repository, and a download tray close at hand.
-- **Clear some room.** Tidy and clean tabs, then find closed pages again in the archive.
-- **Make fewer duplicate tabs.** A same-domain link can ask whether to open a new tab or replace the current one. Hover to pause; remember the choice for that domain.
-- **Fit the way you work.** Resize the sidebar or keep dragging left to collapse it. Swipe over the space switcher or use the keyboard.
+![Mini’s native preview and controls displaying a local test page](docs/media/mini.png)
 
-![Native command panel and customization drawer](docs/media/tools-tour.gif)
+*Native preview capture. The agent needs local command access; an ordinary chat website cannot connect by itself. Mini does not share everyday profiles, extensions, downloads, or camera/microphone access.*
 
-*Tour assembled from native captures. The full [screenshot gallery](docs/media) includes still images.*
+## Small things, close at hand
 
-## Coming from Arc
+| When you want to… | Aava gives you… |
+|---|---|
+| Find a page again | A compact ⌘T panel for tabs, saved pages, history, and the archive |
+| Keep a project together | Nested folders, configurable favorite tiles, and GitHub PR folders |
+| Keep something just for now | Temporary pins with 12, 24, 48, or 72-hour expiry in the current development build |
+| Clear some room | Tidy and clean actions, with closed tabs available in the archive |
+| Get to a file or local project | Local file/address recognition and configurable search engines in the current development build |
+| Make fewer duplicate tabs | A same-domain new-tab/replace choice, with a remembered preference |
+| Fit the window to the task | A resizable, collapsible sidebar and a download tray close at hand |
 
-The point is to keep the familiar habits and add room for your own. Aava is an independent project, not an official Arc continuation.
+![Aava’s native command panel and appearance drawer](docs/media/tools-tour.gif)
 
-| | Arc on Mac | Aava developer preview |
+*Earlier native preview captures. See [development status](docs/public/CURRENT-CHECKPOINT.md) for the distinction between public build 6 and development build 28.*
+
+## Familiar from Arc. More room to make it yours.
+
+| Habit | Arc’s documented Mac workflow | Aava’s approach |
 |---|---|---|
-| Spaces, vertical tabs, nested folders | Familiar core workflow | Yes, with a native sidebar |
-| Browsing profiles | A profile can serve multiple spaces | A separate profile for every space |
-| Favorites | Shared within a profile | Per-space tiles, one/two-column sizing, names and tints |
-| Personalization | Colors, gradients and tab icons | Ten presets, color wheels, image/GIF backgrounds, noise, transparency and glass |
-| Private space lock | Not described in the cited Arc docs | PIN, blurred content and timed relocking; not disk encryption |
-| Small browser window | Little Arc for quick browsing | Isolated Mini for local AI control, with preview, take-over and stop |
-| GitHub folders and tab archive | Existing Arc features | PR/repository folders, tidy/clean and searchable history/archive |
-| Chrome extensions | Documented Chrome Web Store workflow | Chromium integration; broad compatibility still being tested |
-| Call/video popouts | Mini Player | Implemented; real Meet/Teams validation pending |
-| Sync and mobile | Documented sync and other platforms | Local Mac preview; iPhone/iPad comes later |
-| Memory and battery | Established browser | Native shell and lazy tabs; no comparative benchmark yet |
+| Organize the sidebar | Spaces, favorites, pinned tabs, and folders | Familiar layout with independent profiles and per-space favorites |
+| Jump to something | ⌘T command bar | Search tabs, saved pages, history, and archived pages |
+| Make it personal | Space colors/gradients and custom tab icons | Presets, color wheels, image/GIF backgrounds, glass, and icon choices |
+| Keep video nearby | Mini Player | A right-side meeting workbar in the current development build; service validation remains limited |
+| Open a smaller browser | Little Arc for quick browsing | Isolated Mini for local AI control, with a preview and take-over controls |
+| Use extensions | Chrome Web Store workflow | Chromium integration; compatible Arc extension/settings migration in build 28 |
+| Clear and recover tabs | Clear Today, archive, and reopen actions | Tidy/clean, searchable history/archive, and temporary pins |
 
-[Detailed comparison and primary Arc sources →](docs/public/ARC-COMPARISON.md)
+**Aava’s focus:** independent spaces, optional PIN locks, richer per-space styling, a meeting workbar, and a separate workspace for AI browsing. These are design priorities, not a claim that Aava matches every Arc feature.
 
-**Bring your workspace along.** Import Arc spaces, favorites, pins and nested folders. A separate importer offers bookmarks, history, an extension restore list and optional supported cookie transfer into a fresh space. Source profiles are read-only. Extensions are not automatically installed; some sites require signing in again. Password CSV import is separate, and passkeys do not transfer.
+[Comparison notes and primary Arc sources →](docs/public/ARC-COMPARISON.md)
 
-## Build the preview
+## Try Aava
 
-**Apple Silicon · macOS 14+**<br>
-Requires Xcode command-line tools, Swift 5.10+, CMake, Python 3 and several GB of free space.
+**Apple Silicon · macOS 14+ · early preview**
 
-```sh
-git clone https://github.com/jesseglab/aava.git
-cd aava
-python3 scripts/fetch-cef.py
-./scripts/build-mac.sh
-open build/mac/Aava.app
-```
+The [public alpha.2 release](https://github.com/jesseglab/aava/releases/tag/v0.3.0-alpha.2) contains **build 6**. It is Developer ID signed but not notarized, and it does not contain the newer migration and workbar features described above. macOS may prevent it from opening. Do not disable macOS security protections to run it.
 
-The source-build command above produces a locally ad-hoc signed build. The GitHub preview download is separately Developer ID signed by Geeklab. It is not a notarized release or Mac App Store archive. [Build, signing and test details →](docs/public/BUILDING.md)
+**Build 28 is packaged and notarized, but its archive and matching source snapshot are not published here yet.** Follow [releases](https://github.com/jesseglab/aava/releases) for the next download. [Current checkpoint →](docs/public/CURRENT-CHECKPOINT.md)
 
-```sh
-swift test
-```
-
-**93 core tests pass** for this preview. Synthetic native checks cover selected import, isolation and Mini workflows. They do not establish production readiness or broad extension/site compatibility.
+For the published source, see [Build for Mac](docs/public/BUILDING.md). A source build is locally signed; it is not automatically a Geeklab-signed or notarized release.
 
 <details>
 <summary><strong>A few useful shortcuts</strong></summary>
@@ -130,18 +132,16 @@ swift test
 <details>
 <summary><strong>Under the surface</strong></summary>
 
-The interface uses SwiftUI and AppKit rather than an Electron UI renderer. Sites use Chromium Embedded Framework (CEF), pinned in `Apps/macOS/cef-version.json`. Saved pages and restored inactive tabs do not create page renderers; live tabs keep their state until explicitly put to sleep.
+The interface uses SwiftUI and AppKit. Websites run through Chromium Embedded Framework. Each space owns its own persistent browser context; Mini uses a separate temporary profile and authenticated local commands.
 
-Each space owns a persistent Chromium request context. Mini uses a separate temporary profile and an authenticated local Unix socket. No remote debugging port is enabled by default.
-
-CEF is not the full Google Chrome product. Some extension APIs, browser services, media formats and DRM need separate validation. Automatic safe tab discarding, a production update system and measured performance remain work ahead.
+CEF is not the full Google Chrome product. Broad extension compatibility, live Teams calls, production update infrastructure, and security review remain work in progress. There is no measured claim of better memory use, battery life, or speed than Arc or Safari. Notarization verifies distribution requirements; it does not certify every browser feature.
 
 </details>
 
 ## Made by Geeklab
 
-Mac first. iPhone and iPad later. Chromium stays on Mac so extension compatibility remains a priority.
+Mac first, with direct distribution and Chromium. iPhone and iPad are later work; there is no released mobile app or cross-device sync.
 
 [Report a bug](https://github.com/jesseglab/aava/issues/new?template=bug-report.yml) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Notices](NOTICE.md)
 
-Copyright © 2026 Geeklab Oy. An open-source license has not yet been selected for Aava’s original code and branding. Third-party components retain their own licenses. Arc is a trademark of its respective owner; Aava is not affiliated with The Browser Company.
+Copyright © 2026 Geeklab Oy. An open-source license has not yet been selected for Aava’s original code and branding. Third-party components retain their own licenses. Aava is independent of The Browser Company and is not an official Arc continuation.

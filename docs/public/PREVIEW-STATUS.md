@@ -1,4 +1,6 @@
-# Developer preview status
+# Historical public preview: build 6
+
+This page describes the older public download. For the newer local build 28, its notarization, migration features, and remaining validation, see [Current checkpoint](CURRENT-CHECKPOINT.md).
 
 Version: **0.3.0-alpha.2 · build 6**. This is an early Mac developer preview, not a production or App Store release.
 

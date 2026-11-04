@@ -1,43 +1,33 @@
-# Familiar from Arc. Different by design.
+# Familiar from Arc. Aava’s own direction.
 
-This compares Arc’s documented Mac workflows with Aava’s **0.3.0-alpha.1 developer preview**, checked 26 October 2026. It is not a benchmark or a claim of full feature parity. “Aava addition” means a capability emphasized in this implementation; absence from the cited Arc documentation is not proof that no Arc version has it.
+This compares documented Arc Mac workflows with Aava’s current development direction, as of November 4, 2026. **Aava build 28 is a local, notarized development checkpoint; the public download is still build 6.** See the [current checkpoint](CURRENT-CHECKPOINT.md) before choosing a download. This is not a performance benchmark or a claim of complete parity.
 
-| Area | Arc on Mac | Aava preview |
+| Habit | Arc’s documented Mac workflow | Aava’s approach |
 |---|---|---|
-| Spaces, vertical tabs and saved folders | Core Arc workflow | Familiar native sidebar, nested folders and emoji spaces |
-| Browsing identity | One profile can be assigned to multiple spaces | Every space gets its own independent profile |
-| Favorites | Shared across spaces in the same profile | Per-space tiles; one or two columns, names and color tints |
-| Themes | Space colors/gradients and custom tab icons | Ten presets, color wheels, image/GIF backgrounds, noise/transparency, icon styles and optional glass |
-| Space access lock | Profile separation; PIN space locks are not described in the cited docs | PIN blur/lock with stay-unlocked and idle-time choices; not disk encryption |
-| Small browser window | Little Arc for quick browsing | Separate, viewable Mini session designed for local AI control, with take-over and stop |
-| GitHub live folders | Documented Arc feature | Configurable PR folders, repository grouping and status indicators; not claimed as a new invention |
-| Tab cleanup and archive | Auto-archive and searchable archive | Tidy/clean actions, archive and history search |
-| New-tab link handling | Arc offers Peek and link routing | Same-domain new-tab/replace chooser, hover-paused countdown and remembered preference; different behavior, not Peek parity |
-| Chrome extensions | Documented extension commands and Chrome Web Store workflow | CEF integration and restore list; broad compatibility/install testing remains a release gate |
-| Video popouts | Mini Player is documented | Capture/popout implementation; real Meet/Teams acceptance tests still pending |
-| Sync and other platforms | Arc documents synced spaces/tabs and multiple platforms | Local Mac preview; no encrypted sync or released iOS app |
-| Moving from Arc | Native Arc data | Spaces, pins and folders plus a separate profile-data importer; some sign-ins must be repeated |
-| Memory and battery | Established browser with its own optimizations | Native shell and lazy tabs; no measured claim of superiority |
+| Sidebar organization | Spaces, favorites, pinned tabs, and folders | Native sidebar, nested folders, per-space favorite tiles, and independent browser profiles |
+| Navigation | Command bar, existing-tab navigation, archive, and reopen actions | Compact command panel covering open/saved tabs, history, and archive |
+| Appearance | Space colors/gradients and custom tab names/icons | Ten presets, color wheels, image/GIF backgrounds, transparency/noise, and optional glass |
+| Nearby video | Mini Player | Meeting workbar in current development, with resizable tiles and an expanded overlay; live service coverage remains limited |
+| Smaller browser | Little Arc for quick browsing | Temporary, isolated Mini for local AI control, with preview, take-over, and stop |
+| Extensions | Chrome Web Store and extension management commands | Chromium integration; compatible installed Arc extension/settings migration in build 28 |
+| Cleanup | Clear Today, archive, and reopen commands | Tidy/clean, searchable archive, and temporary pins in current development |
 
-## Aava’s additions, in practical terms
+Sources for Arc’s sidebar, commands and extension workflow: [Command Bar Actions](https://start.arc.net/command-bar-actions). Video and Little Arc: [Master your multitasking](https://start.arc.net/master-multitasking). Themes and custom tab icons: [Paint with the internet](https://start.arc.net/paint-the-internet). These primary pages were reachable when reviewed on November 4; they describe Arc workflows, not a guarantee of continued service availability.
 
-**A private space can actually close its curtains.** Blur its page and sidebar until the PIN is entered, with configurable relocking. This is local access control, not a replacement for macOS disk encryption.
+## What Aava emphasizes
 
-**AI work gets a separate browser session.** Mini’s temporary profile does not share your ordinary tabs or sign-ins. Its visible preview and take-over/stop controls make automation inspectable. A tool needs local command access; an ordinary chat interface cannot connect by itself.
+**Independent spaces.** Each space owns its browsing profile, including site storage and extension settings. Importing multiple spaces from one Arc profile creates independent copies in Aava.
 
-**Personalization goes further than a gradient.** Give each space an image or GIF, tune noise and transparency, choose an icon style and make important favorites span two columns.
+**Optional PIN access.** A locked space obscures its page and sidebar until unlocked, with stay-unlocked and idle-time choices. This is local interface access control, not encryption of the entire profile on disk.
 
-**A small decision can prevent a tab pile-up.** A same-domain link that asks for another tab can instead replace the current one, with a per-domain preference.
+**A place for meetings.** A right-hand workbar places available presentation and participant tiles beside the page, with controls at the bottom. Actual feed availability depends on the provider. Remote sharing and live Teams behavior remain to be validated.
 
-## Primary sources for Arc
+**AI work beside your own.** Mini keeps a local agent’s browser session separate from your everyday tabs and sign-ins. An ordinary chat website cannot connect by itself; the agent needs local command access.
 
-- [Spaces](https://resources.arc.net/hc/en-us/articles/19228064149143-Spaces-Distinct-Browsing-Areas)
-- [Profiles and shared identity](https://resources.arc.net/hc/en-us/articles/19227964556183-Profiles-Separate-Work-Personal-Browsing)
-- [Pinned tabs and favorites](https://resources.arc.net/hc/en-us/articles/19231060187159-Pinned-Tabs-Tabs-you-want-to-stick-around)
-- [Themes and custom tabs](https://start.arc.net/paint-the-internet)
-- [Library and archive](https://resources.arc.net/hc/en-us/articles/19230634389911-Library-A-home-for-your-downloads-archived-tabs-easels-and-more)
-- [Organize: GitHub folders, auto-archive and routing](https://resources.arc.net/hc/en-us/sections/19211839689111-Organize)
-- [Commands, extensions and Little Arc](https://start.arc.net/command-bar-actions)
-- [Mac release notes, Little Arc and Mini Player](https://start.arc.net/release-notes)
+**A configurable home.** Background images/GIFs, color controls, icon choices, and configurable favorite tiles are part of each space. These are Aava’s implementation choices, not claims that every customization is unique to Aava.
 
-Aava is not affiliated with The Browser Company. Arc names are used only to explain comparison and migration.
+## What this comparison does not promise
+
+Aava does not claim to replace every Arc feature. There is no released iOS app or cross-device sync, no comparative memory/battery benchmark, and no guarantee that every Chrome extension or meeting service works. Broad compatibility, updates, and security validation remain active work.
+
+Arc’s former help-center URLs used in the earlier comparison no longer resolved during this review. The references above use the remaining reachable first-party tour pages. Aava is independent of The Browser Company and is not an official Arc continuation.
