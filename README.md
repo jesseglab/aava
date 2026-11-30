@@ -1,5 +1,4 @@
-<p align="center"><img src="docs/media/app-icon.png" width="88" alt="Aava’s ink and periwinkle A"></p>
-<p align="center"><strong>A personal Mac browser, by Geeklab.</strong></p>
+![Aava Black Pearl. The Aava and Nightly icons beside an iridescent oyster shell.](docs/media/black-pearl-cover.jpg)
 <p align="center">
   <a href="#make-yourself-at-home">Explore</a> ·
   <a href="#bring-arc-with-you">Move from Arc</a> ·
@@ -8,13 +7,13 @@
   <a href="docs/public/CURRENT-CHECKPOINT.md">Development status</a>
 </p>
 
-![Room to browse. Familiar spaces. Your own rhythm. Aava by Geeklab.](docs/media/github-cover.svg)
+Black Pearl brings an ivory wave and dark nacre finish to Aava for Mac. The WebKit edition comes in two channels. **Aava** keeps your everyday Spaces. **Aava Nightly** has its own violet crescent icon, a separate profile, and a reset in Settings. On first launch, choose your Space name, colors, sidebar icons, glass, and search engine. Arc import is optional.
 
 Aava puts your projects, people, and favorite corners of the internet within reach. A compact sidebar. Spaces that feel like yours. Chromium for websites and extensions, wrapped in a native Mac interface.
 
 **SwiftUI + AppKit · Chromium / CEF · Apple Silicon · macOS 14+**
 
-> **Where things stand — November 4, 2026**<br>
+> **Chromium preview availability (November 4, 2026)**<br>
 > This tour includes the current development checkpoint, **0.3.0 build 28**, which is Developer ID signed and notarized. The public download and published app source still reflect the older **alpha.2 / build 6**, which is signed but **not notarized**. Build 28 is not yet a public download. [Exact release and validation status →](docs/public/CURRENT-CHECKPOINT.md)
 
 ## Make yourself at home
